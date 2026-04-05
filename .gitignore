@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors and IDEs
+.idea/
+.vs/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.DotSettings.user
+
+# Logs
+*.log
+logs/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+appsettings.Development.json
+
+# .NET build outputs
+bin/
+obj/
+TestResults/
+[Dd]ebug/
+[Rr]elease/
+publish/
+artifacts/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Coverage and diagnostics
+coverage/
+coverage-report/
+*.coverage
+*.coveragexml
+*.pidb
+*.svclog
+
+# Local data and caches
+node_modules/
+*.db
+*.sqlite
+*.sqlite3
